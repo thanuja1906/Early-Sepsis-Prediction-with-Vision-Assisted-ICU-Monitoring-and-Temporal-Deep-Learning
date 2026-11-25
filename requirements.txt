@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+torch
+torchvision
+opencv-contrib-python
+mediapipe
+fastapi
+uvicorn
+streamlit
+plotly
+jupyter
