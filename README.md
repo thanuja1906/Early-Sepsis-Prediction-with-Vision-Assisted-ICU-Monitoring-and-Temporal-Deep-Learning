@@ -178,11 +178,11 @@ Dataset access and redistribution are subject to the original dataset's terms an
 
 ## Author
 
-**Thanuja Apuri**
+**Thanuja Apuri & Gajawada Chinmai**
 
 B.Tech – Information Technology
 
-GitHub: [thanuja1906](https://github.com/thanuja1906)
+GitHub: [thanuja1906 & Chinmai13](https://github.com/thanuja1906)
 
 ---
 
