@@ -98,9 +98,53 @@ earlySepsisPrediction/
 │   ├── face_detection.py
 │   └── skin_region_extraction.py
 │
+├── docs/
+│   └── images/
+│       ├── system-architecture.png
+│       ├── patient-registration.png
+│       ├── clinical-monitoring.png
+│       ├── sepsis-prediction.png
+│       ├── vision-monitoring.png
+│       └── patient-report.png
+│
 ├── .gitignore
 └── README.md
 ```
+## Application Screenshots
+
+### 1. Patient Registration
+
+Allows users to register a new patient by entering basic patient details and creating an individual patient record for monitoring.
+
+\<p align="center">
+&#x20; \<img src="docs/images/patient-registration.png" alt="Patient Registration" width="800">
+\</p>
+
+### 2. Clinical Monitoring
+
+Displays patient-specific clinical observations and uploaded laboratory data for monitoring and further analysis.
+
+\<p align="center">   \<img src="docs/images/clinical-monitoring.png" alt="Clinical Monitoring" width="800"> \</p>
+
+### 3. Sepsis Prediction
+
+Uses a trained BiLSTM model to analyze clinical time-series data and generate an experimental sepsis prediction score.
+
+\<p align="center">   \<img src="docs/images/sepsis-prediction.png" alt="Sepsis Prediction" width="800"> \</p>
+
+### 4. Vision-Assisted Monitoring
+
+Uses webcam-based facial video processing and rPPG techniques to estimate heart rate as an additional patient-monitoring feature.
+
+\<p align="center">   \<img src="docs/images/vision-monitoring.png" alt="Vision-Assisted Monitoring" width="800"> \</p>
+
+### 5. Patient Report
+
+Generates a patient-specific report summarizing available clinical observations, prediction results, and monitoring information.
+
+\<p align="center">
+&#x20; \<img src="docs/images/patient-report.png" alt="Patient Report" width="800">
+\</p>
 
 ## Installation and Setup
 
