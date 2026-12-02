@@ -21,3 +21,4 @@ saved_models/
 
 # Environment secrets
 .env
+*.db
